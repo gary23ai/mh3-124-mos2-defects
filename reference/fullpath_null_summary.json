@@ -1,0 +1,96 @@
+{
+ "disc_ds": null,
+ "series": "12",
+ "thr": 6.0,
+ "null_sigmas": [
+  2.0,
+  4.0,
+  8.0
+ ],
+ "retrace_poses": false,
+ "n_null_rand": 60,
+ "n_sites": 183,
+ "n_eligible": 120,
+ "sigma_counts": {
+  "2.0": 179,
+  "4.0": 4,
+  "8.0": 0
+ },
+ "score_range": [
+  -1.4595203480804688,
+  5.99456299185343
+ ],
+ "reproduced_real": true,
+ "defects": [
+  {
+   "id": "D0",
+   "T_rev": 14.767965653446527,
+   "T_rep2": 13.363638521665429,
+   "p_T_rev": 0.008333333333333333,
+   "p_T_rev_incl_selection": 0.005434782608695652,
+   "n_null_ge_rev": 0,
+   "p_T_rep2": 0.008333333333333333,
+   "p_T_rep2_incl_selection": 0.005434782608695652,
+   "n_null_ge_rep2": 0
+  },
+  {
+   "id": "D1",
+   "T_rev": 9.211541824960731,
+   "T_rep2": 6.968994064034771,
+   "p_T_rev": 0.008333333333333333,
+   "p_T_rev_incl_selection": 0.005434782608695652,
+   "n_null_ge_rev": 0,
+   "p_T_rep2": 0.008333333333333333,
+   "p_T_rep2_incl_selection": 0.005434782608695652,
+   "n_null_ge_rep2": 0
+  },
+  {
+   "id": "D2",
+   "T_rev": 19.867022661145572,
+   "T_rep2": 7.187812604468813,
+   "p_T_rev": 0.008333333333333333,
+   "p_T_rev_incl_selection": 0.005434782608695652,
+   "n_null_ge_rev": 0,
+   "p_T_rep2": 0.008333333333333333,
+   "p_T_rep2_incl_selection": 0.005434782608695652,
+   "n_null_ge_rep2": 0
+  },
+  {
+   "id": "D3",
+   "T_rev": 2.450252601472354,
+   "T_rep2": 1.6576600082522996,
+   "p_T_rev": 0.13333333333333333,
+   "p_T_rev_incl_selection": 0.08695652173913043,
+   "n_null_ge_rev": 15,
+   "p_T_rep2": 0.15,
+   "p_T_rep2_incl_selection": 0.09782608695652174,
+   "n_null_ge_rep2": 17
+  },
+  {
+   "id": "D4",
+   "T_rev": 2.8812844452458775,
+   "T_rep2": 1.5511482917083919,
+   "p_T_rev": 0.09166666666666666,
+   "p_T_rev_incl_selection": 0.059782608695652176,
+   "n_null_ge_rev": 10,
+   "p_T_rep2": 0.2,
+   "p_T_rep2_incl_selection": 0.13043478260869565,
+   "n_null_ge_rep2": 23
+  },
+  {
+   "id": "D5",
+   "T_rev": 2.9356451585383687,
+   "T_rep2": 1.711139346590179,
+   "p_T_rev": 0.075,
+   "p_T_rev_incl_selection": 0.04891304347826087,
+   "n_null_ge_rev": 8,
+   "p_T_rep2": 0.14166666666666666,
+   "p_T_rep2_incl_selection": 0.09239130434782608,
+   "n_null_ge_rep2": 16
+  }
+ ],
+ "T_rev_null_p95": 3.099182279300394,
+ "T_rev_null_max": 4.3850283533360175,
+ "T_rep2_null_p95": 2.0777913887328108,
+ "T_rep2_null_max": 4.541023638794625
+}

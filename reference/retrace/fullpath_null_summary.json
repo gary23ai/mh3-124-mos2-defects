@@ -1,0 +1,85 @@
+{
+ "disc_ds": null,
+ "series": "12",
+ "thr": 6.0,
+ "null_sigmas": [
+  2.0,
+  4.0,
+  8.0
+ ],
+ "retrace_poses": true,
+ "n_null_rand": 60,
+ "n_sites": 186,
+ "n_eligible": 114,
+ "sigma_counts": {
+  "2.0": 181,
+  "4.0": 5,
+  "8.0": 0
+ },
+ "score_range": [
+  -0.13725950086731395,
+  5.7237899907116665
+ ],
+ "reproduced_real": false,
+ "defects": [
+  {
+   "id": "D0",
+   "T_rev": 14.505922421993251,
+   "T_rep2": 12.729591729722824,
+   "p_T_rev": 0.008928571428571428,
+   "p_T_rev_incl_selection": 0.0053475935828877,
+   "n_null_ge_rev": 0,
+   "p_T_rep2": 0.008695652173913044,
+   "p_T_rep2_incl_selection": 0.0053475935828877,
+   "n_null_ge_rep2": 0
+  },
+  {
+   "id": "D1",
+   "T_rev": 9.780117197578718,
+   "T_rep2": 6.673255652021353,
+   "p_T_rev": 0.008928571428571428,
+   "p_T_rev_incl_selection": 0.0053475935828877,
+   "n_null_ge_rev": 0,
+   "p_T_rep2": 0.008695652173913044,
+   "p_T_rep2_incl_selection": 0.0053475935828877,
+   "n_null_ge_rep2": 0
+  },
+  {
+   "id": "D2",
+   "T_rev": 2.7820269967111675,
+   "T_rep2": 1.5566976532862355,
+   "p_T_rev": 0.07142857142857142,
+   "p_T_rev_incl_selection": 0.0427807486631016,
+   "n_null_ge_rev": 7,
+   "p_T_rep2": 0.16521739130434782,
+   "p_T_rep2_incl_selection": 0.10160427807486631,
+   "n_null_ge_rep2": 18
+  },
+  {
+   "id": "D3",
+   "T_rev": 3.276391049277165,
+   "T_rep2": 1.7631559331913196,
+   "p_T_rev": 0.05357142857142857,
+   "p_T_rev_incl_selection": 0.03208556149732621,
+   "n_null_ge_rev": 5,
+   "p_T_rep2": 0.09565217391304348,
+   "p_T_rep2_incl_selection": 0.058823529411764705,
+   "n_null_ge_rep2": 10
+  },
+  {
+   "id": "D4",
+   "T_rev": 2.959310400057851,
+   "T_rep2": 2.3231946334445133,
+   "p_T_rev": 0.0625,
+   "p_T_rev_incl_selection": 0.0374331550802139,
+   "n_null_ge_rev": 6,
+   "p_T_rep2": 0.05217391304347826,
+   "p_T_rep2_incl_selection": 0.03208556149732621,
+   "n_null_ge_rep2": 5
+  }
+ ],
+ "T_rev_null_p95": 2.955638869660272,
+ "T_rev_null_max": 4.1388868561191705,
+ "T_rep2_null_p95": 2.226174933860087,
+ "T_rep2_null_max": 3.25747708554745
+}

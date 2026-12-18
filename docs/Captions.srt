@@ -1,0 +1,93 @@
+1
+00:00:01,083 --> 00:00:05,875
+This bright spot might be a defect. Would you see it again on the return sweep?
+
+2
+00:00:06,083 --> 00:00:10,458
+We asked which signals repeat, and whether the first sweep can predict them.
+
+3
+00:00:11,375 --> 00:00:17,792
+We measured a single field of MoS₂ using conductive atomic force microscopy.
+
+4
+00:00:18,000 --> 00:00:23,625
+At each of forty-one voltages, we compare
+the current at a site with its local background.
+
+5
+00:00:23,833 --> 00:00:27,917
+Drift moves the image, so we align the scans before measuring.
+
+6
+00:00:28,833 --> 00:00:32,667
+Here are six candidate sites in the paired reconstruction.
+
+7
+00:00:32,875 --> 00:00:38,042
+We match positions across registrations because detection order can change.
+
+8
+00:00:38,250 --> 00:00:43,000
+Only four have a corresponding detection in the retrace registration.
+
+9
+00:00:43,917 --> 00:00:47,542
+Follow the current contrast as the voltage changes.
+
+10
+00:00:47,750 --> 00:00:54,583
+We require reliable tracking, matching signs and
+a signal at least three standard errors from zero.
+
+11
+00:00:54,792 --> 00:00:57,667
+Both sweeps must pass at the same voltage.
+
+12
+00:00:58,583 --> 00:01:03,042
+Site zero passed at nineteen voltages and site one at fifteen.
+
+13
+00:01:03,250 --> 00:01:08,125
+Site two had a high discovery score, but no voltage passed every check.
+
+14
+00:01:08,292 --> 00:01:13,458
+Doubling the error estimates left just six and seven passes at the first two sites.
+
+15
+00:01:14,417 --> 00:01:18,250
+For prediction, we registered the first sweep independently.
+
+16
+00:01:18,458 --> 00:01:24,250
+Five sites matched. We trained on four and withheld all forty-one voltages at the fifth.
+
+17
+00:01:24,417 --> 00:01:27,000
+We repeated that process for each site.
+
+18
+00:01:27,958 --> 00:01:32,375
+We measured probability error with the Brier score. Lower is better.
+
+19
+00:01:32,542 --> 00:01:37,750
+The neural models improved on a hard threshold. A single network scored best.
+
+20
+00:01:37,958 --> 00:01:43,000
+With only five sites, the difference from logistic regression remains uncertain.
+
+21
+00:01:43,917 --> 00:01:47,167
+A prediction can tell us where to repeat a measurement.
+
+22
+00:01:47,375 --> 00:01:52,458
+We still report a defect response only when the paired observations support it.
+
+23
+00:01:52,667 --> 00:01:56,208
+Another field would test whether those priorities transfer.
