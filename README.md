@@ -43,3 +43,9 @@ The analysis can be checked offline using the bundled results. Python dependenci
 In a separate sensitivity analysis, five sites matched after registering the first sweep alone. On 205 site-bias pairs, the shared network predicted a trackable same-sign reverse contrast with a Brier score of 0.0832. Logistic regression scored 0.0888. Their paired site-bootstrap interval for the difference includes zero. We retain direct bidirectional flags for reporting.
 
 Run python check_learning.py for a quick check of the archived learning results, using only the standard library. See [the implementation, controls and limitations](extension/README.md). Run bash learn.sh with the same data path after the main analysis.
+
+## Two additional reverse-sweep measurements
+
+Run `python sprint/check.py` with NumPy. This offline sensitivity study uses the [released whole-site out-of-fold predictions](extension/evidence/sensitivity/oof.csv) from the single-head network. For each of 128 random 21/20 partitions, the script acquires the two eligible return labels with probabilities nearest 0.5, fits one regularized shift in log odds, and scores the other 20 disjoint test biases. The same partition applies to every site. The implementation independently solves the convex objective by bisection and compares each site with [the archived scores](sprint/site_scores.csv).
+
+The first set of partitions gave mean Brier scores of 0.08045 before and 0.07526 after the update. The mean improved in 115 of 128 partitions, but only two of five sites improved on average. A second seed gave 0.08058 and 0.07365. Both comparisons are conditional on matched sites within one field. These simulated measurements cost two extra return labels per site. The original zero-feedback comparison remains in Table 1.
